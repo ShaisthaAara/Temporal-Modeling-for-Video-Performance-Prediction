@@ -1,0 +1,104 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv/
+venv
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.project
+.pydevproject
+.settings/
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+# Model Checkpoints & Logs (large files)
+checkpoints/
+logs/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# Features Cache (extracted video features)
+features/
+*.npy
+*.npz
+
+# Video Files (large)
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.webm
+*.wmv
+*.flv
+
+# Data
+data/
+datasets/
+*.csv
+*.json
+!configs/*.json
+
+# HuggingFace Cache
+.cache/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Secrets & Config
+.env
+.env.local
+*.pem
+*.key
+credentials.json
+secrets.json
+
+# Temporary Files
+tmp/
+temp/
+*.tmp
+*.temp
+*.log
+
+# Plan files (Claude Code)
+.claude/
